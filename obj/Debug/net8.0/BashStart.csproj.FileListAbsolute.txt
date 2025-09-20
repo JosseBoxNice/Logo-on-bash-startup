@@ -1,0 +1,14 @@
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.GeneratedMSBuildEditorConfig.editorconfig
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.AssemblyInfoInputs.cache
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.AssemblyInfo.cs
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.csproj.CoreCompileInputs.cache
+C:\MyFiles\CodingProjects\BashStart\bin\Debug\net8.0\BashStart.exe
+C:\MyFiles\CodingProjects\BashStart\bin\Debug\net8.0\BashStart.deps.json
+C:\MyFiles\CodingProjects\BashStart\bin\Debug\net8.0\BashStart.runtimeconfig.json
+C:\MyFiles\CodingProjects\BashStart\bin\Debug\net8.0\BashStart.dll
+C:\MyFiles\CodingProjects\BashStart\bin\Debug\net8.0\BashStart.pdb
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.dll
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\refint\BashStart.dll
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.pdb
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\BashStart.genruntimeconfig.cache
+C:\MyFiles\CodingProjects\BashStart\obj\Debug\net8.0\ref\BashStart.dll
